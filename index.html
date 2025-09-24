@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Para o Amor da Minha Vida 💖</title>
+
+  <!-- LINK DO CSS EXTERNO -->
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <!-- Corações flutuando -->
+  <script>
+    const totalHearts = 30;
+    for (let i = 0; i < totalHearts; i++) {
+      let heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (Math.random() * 5 + 5) + "s";
+      heart.style.opacity = Math.random();
+      heart.style.transform = `scale(${Math.random() + 0.5})`;
+      document.body.appendChild(heart);
+    }
+  </script>
+
+  <!-- Página Inicial -->
+  <div class="container" id="inicio">
+    <h1>Para o Amor da Minha Vida 💕</h1>
+    <p>Desde que você entrou na minha vida, tudo ficou mais bonito.</p>
+    <p>Você é a razão do meu sorriso e da minha paz. 🌹</p>
+    <p>Te amo mais a cada dia. Obrigado por existir! 🥰</p>
+
+    <!-- Versículo -->
+    <div class="versiculo">
+      "O amor é paciente, o amor é bondoso. Não inveja, não se vangloria, não se orgulha.  
+      Tudo sofre, tudo crê, tudo espera, tudo suporta."  
+      <strong>1 Coríntios 13:4-7</strong>
+    </div>
+
+    <a href="javascript:void(0);" class="botao-album" onclick="mostrarAlbum()">Nosso Álbum de Fotos 📸</a>
+  </div>
+
+  <!-- Álbum de Fotos -->
+  <div class="container" id="album" style="display: none;">
+    <h1>Nosso Álbum de Fotos 💖</h1>
+    <h2>Só para relembrar de todos os momentos incríveis nossos juntos</h2>
+    <div class="album-section">
+      <!-- Substitua por suas imagens reais -->
+      <img src="fotos/IMG_20250621_204637.jpg" alt="">
+      <img src="fotos/IMG_20250621_195524.jpg" alt="">
+      <img src="fotos/IMG_20250301_220847.jpg" alt="">
+      <img src="fotos/IMG_20250301_181158.jpg" alt="">
+      <img src="fotos/IMG_20250301_181127.jpg" alt="">
+      <img src="fotos/IMG_20250208_223709.jpg" alt="">
+      <img src="fotos/IMG_20250118_170612.jpg" alt="">
+      <img src="fotos/IMG_20241222_214834.jpg" alt="">
+      <img src="fotos/IMG_20241222_214754.jpg" alt="">
+      <img src="fotos/IMG_20241222_214730.jpg" alt="">
+      <img src="fotos/IMG_20241222_213816.jpg" alt="">
+      <img src="fotos/IMG_20241116_221807.jpg" alt="">
+      <img src="fotos/IMG_20241116_221718.jpg" alt="">
+      <img src="fotos/IMG_20241010_193210.jpg" alt="">
+      <img src="fotos/IMG_20241010_153836.jpg" alt="">
+      <img src="fotos/IMG_20241005_172327.jpg" alt="">
+      <img src="fotos/IMG_20240811_215816280.jpg" alt="">
+    </div>
+    <a href="javascript:void(0);" class="botao-album" onclick="voltarInicio()">Voltar para a Página Inicial</a>
+  </div>
+
+  <!-- Script para trocar páginas -->
+  <script>
+    function mostrarAlbum() {
+      document.getElementById('inicio').style.display = 'none';
+      document.getElementById('album').style.display = 'block';
+      window.scrollTo(0, 0);
+    }
+
+    function voltarInicio() {
+      document.getElementById('album').style.display = 'none';
+      document.getElementById('inicio').style.display = 'block';
+      window.scrollTo(0, 0);
+    }
+  </script>
+
+</body>
+</html>

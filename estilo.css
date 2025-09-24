@@ -1,0 +1,159 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffc0cb, #ff69b4);
+    color: #fff;
+    text-align: center;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+  }
+  
+  /* Container com bordas brancas */
+  .container {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 50px 30px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 25px;
+    border: 2px solid #fff;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+    position: relative;
+    z-index: 2;
+  }
+  
+  /* Título romântico */
+  h1 {
+    font-family: 'Segoe UI', cursive;
+    font-size: 3.2em;
+    color: #ffffff;
+    margin-bottom: 20px;
+  }
+  
+  /* Subtítulo e parágrafos */
+  h2 {
+    color: #ff4d6d;
+    margin-top: 20px;
+    margin-bottom: 10px;
+  }
+  
+  p {
+    font-size: 1.4em;
+    margin: 15px 0;
+    color: #fffdfd;
+    line-height: 1.6;
+  }
+  
+  /* Versículo com borda */
+  .versiculo {
+    font-size: 1.2em;
+    margin-top: 40px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px dashed #ffffff;
+    border-radius: 20px;
+    font-style: italic;
+    color: #fff8f8;
+  }
+  
+  .versiculo strong {
+    display: block;
+    margin-top: 15px;
+    color: #ff4d6d;
+    font-weight: bold;
+  }
+  
+  /* Botões */
+  .botao-album {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    background-color: #fff;
+    color: #ff4d6d;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 1.2em;
+    text-decoration: none;
+    border: 2px solid #ff4d6d;
+    transition: 0.3s;
+  }
+  
+  .botao-album:hover {
+    background-color: #ffe4e1;
+    transform: scale(1.05);
+  }
+  
+  /* Álbum de fotos */
+  .album-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+  }
+  
+  .album-section img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    border: 2px solid #ffffff;
+    transition: transform 0.3s ease;
+  }
+  
+  .album-section img:hover {
+    transform: scale(1.05);
+    border-color: #ff4d6d;
+  }
+  
+  /* Corações flutuando */
+  .heart {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Love_Heart_SVG.svg/1024px-Love_Heart_SVG.svg.png') no-repeat center;
+    background-size: contain;
+    opacity: 0.7;
+    animation: float 10s linear infinite;
+    z-index: 0;
+  }
+  
+  @keyframes float {
+    0% {
+      transform: translateY(100vh) scale(1);
+      opacity: 0;
+    }
+    10% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(-10vh) scale(1.5);
+      opacity: 0;
+    }
+  }
+  
+  /* Fundo com brilho */
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 70%);
+    animation: shimmer 10s infinite linear;
+    z-index: 0;
+  }
+  
+  @keyframes shimmer {
+    0% {
+      background-position: 0 0;
+    }
+    100% {
+      background-position: 100vw 100vh;
+    }
+  }
+  
